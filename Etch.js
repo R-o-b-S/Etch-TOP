@@ -31,9 +31,19 @@ function removeBoard (name) {
 }
 
 function newBoard () {
-    squaresN = window.prompt("how many squares do you need? (max 100)");
-    rows = squaresN;
-    removeBoard ("square");
-    removeBoard ("row");
-    grid (squaresN, rows);
+    inp = window.prompt("how many squares do you need? (max 100)");
+    squaresN = Number(inp);
+    console.log(squaresN);
+    if (squaresN === null) {window.alert("Can't be empty"); }
+    else if (squaresN > 100) {window.alert("Can't be > 100");}
+    else if (squaresN < 1) {window.alert("Can't be < 1");}
+    else if (isFinite(squaresN) === false) {window.alert("Has to be a number");}
+    else {
+        rows = squaresN;
+        removeBoard ("square");
+        removeBoard ("row");
+        grid (squaresN, rows);
+        }
+
+    
 }
