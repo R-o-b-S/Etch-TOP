@@ -9,10 +9,18 @@ function grid (n, r){
         for (let i=0; i<n; i++) {
             const newDiv = document.createElement("div");
             newDiv.classList.add("square");
+            let idhere = e +"."+ i;
+            newDiv.setAttribute ("id", idhere);
             newRow.appendChild(newDiv);
+
+            const color = document.getElementById(idhere);
+            color.addEventListener("mouseover", (event) => {
+                color.style.backgroundColor="blue";
+            }) //change square color on mouseover
         }
     }
 }
 
 grid (squaresN, rows);
+
 
