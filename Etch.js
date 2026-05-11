@@ -23,4 +23,15 @@ function grid (n, r){
 
 grid (squaresN, rows);
 
+function removeBoard (name) {
+    let divs = document.getElementsByClassName(name);
+    while (divs.length > 0) {
+        divs[0].parentNode.removeChild(divs[0]);
+    }
+}
 
+function newBoard () {
+    window.prompt("how many squares do you need? (max 100)");
+    removeBoard ("square");
+    removeBoard ("row");
+}

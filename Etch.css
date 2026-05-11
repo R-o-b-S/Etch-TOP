@@ -9,6 +9,7 @@ html {
     border-color: brown;
     max-width: 600px;
     max-height: 600px;
+    flex-grow: 1;
 }
 
 .row {
@@ -20,7 +21,6 @@ html {
 .square {
     display: flex;
     background-color: white;
-    flex-basis: 10px;
     flex-grow: 1;
     border-style: solid;
     border-width: 1px;
@@ -37,4 +37,8 @@ html {
     border-width: 1px;
     border-color: gainsboro;
     aspect-ratio: 1/1;
+}
+
+#newBoard {
+    display: flex;
 }
