@@ -31,7 +31,9 @@ function removeBoard (name) {
 }
 
 function newBoard () {
-    window.prompt("how many squares do you need? (max 100)");
+    squaresN = window.prompt("how many squares do you need? (max 100)");
+    rows = squaresN;
     removeBoard ("square");
     removeBoard ("row");
+    grid (squaresN, rows);
 }
